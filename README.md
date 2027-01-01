@@ -1,5 +1,9 @@
 # HostelCare
 
+[Live demo](https://hostelcare-zeur.onrender.com/)
+
+The free Render service may take a moment to start after inactivity. Demo data and uploaded files may reset.
+
 HostelCare is a web app for reporting and managing hostel complaints. Students can submit an issue with their room number, track its progress, and leave feedback after it is resolved. Hostel staff can review complaints, and administrators can prioritize them and update their status.
 
 ## Features
